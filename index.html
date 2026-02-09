@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Validación de Títulos</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f2f2f2;
+}
+
+.contenedor{
+  max-width:420px;
+  margin:20px auto;
+  background:#fff;
+  border-radius:14px;
+  box-shadow:0 4px 14px rgba(0,0,0,.15);
+  overflow:hidden;
+}
+
+/* ENCABEZADO */
+.encabezado img{
+  width:100%;
+  display:block;
+}
+
+/* BARRAS */
+.barra{
+  background:#b19063;
+  padding:12px 18px;
+  font-weight:bold;
+  font-size:18px;
+}
+
+/* CONTENIDO */
+.contenido{
+  padding:18px;
+}
+
+.fila{
+  margin-bottom:10px;
+  font-size:15px;
+}
+
+.fila strong{
+  font-weight:bold;
+}
+
+/* ESTATUS */
+.estatus{
+  margin-top:10px;
+}
+
+.estatus strong{
+  font-weight:bold;
+  color:#000;
+}
+
+.estatus span{
+  font-weight:bold;
+  color:#1f9d3a;
+}
+
+/* CORTE VISUAL */
+.corte{
+  height:8px;
+  margin-top:10px;
+  background:linear-gradient(to bottom, rgba(0,0,0,0.12), rgba(0,0,0,0));
+}
+
+/* PIE DE PÁGINA */
+.pie{
+  text-align:center;
+  font-size:11.5px;
+  color:#444;
+  padding:18px 18px 22px;
+  line-height:1.35;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+  <!-- ENCABEZADO -->
+  <div class="encabezado">
+    <img src="https://i.imgur.com/6YKooXh.jpeg" alt="Encabezado">
+  </div>
+
+  <!-- VALIDACIÓN -->
+  <div class="barra">Validación de Títulos</div>
+  <div class="contenido">
+    <div class="fila">
+      <strong>Autoridad que expide el certificado:</strong>
+      SECRETARÍA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN DEL ESTADO DE MÉXICO
+    </div>
+    <div class="fila">
+      <strong>Nivel Educativo:</strong> LICENCIATURA
+    </div>
+    <div class="estatus">
+      <strong>Estatus:</strong>
+      <span>
+        TÍTULO AUTENTICADO POR LA SECRETARÍA DE EDUCACIÓN, CIENCIA,
+        TECNOLOGÍA E INNOVACIÓN DEL ESTADO DE MÉXICO
+      </span>
+    </div>
+  </div>
+
+  <!-- DATOS ALUMNO -->
+  <div class="barra">Datos de Alumno(a)</div>
+  <div class="contenido">
+    <div class="fila"><strong>Nombre:</strong> ARDNOL FRANCISCO PONCE RIVERA</div>
+    <div class="fila"><strong>CURP:</strong> PORA040530HMCNVRA3</div>
+    <div class="fila"><strong>Sexo:</strong> H</div>
+  </div>
+
+  <!-- DATOS ESCUELA -->
+  <div class="barra">Datos de la Escuela</div>
+  <div class="contenido">
+    <div class="fila"><strong>Cve. Institución:</strong> 150050</div>
+    <div class="fila">
+      <strong>Nombre:</strong>
+      ESCUELA NORMAL 1 DE TOLUCA (ESC. NORMAL, NO. 1 TOLUCA)
+    </div>
+  </div>
+
+  <!-- DATOS TÍTULO -->
+  <div class="barra">Datos del Título</div>
+  <div class="contenido">
+    <div class="fila"><strong>Número de folio:</strong> TE151000181</div>
+    <div class="fila">
+      <strong>Nombre Carrera:</strong>
+      LICENCIATURA EN ENSEÑANZA Y APRENDIZAJE DEL INGLÉS EN EDUCACIÓN SECUNDARIA
+    </div>
+  </div>
+
+  <!-- CORTE -->
+  <div class="corte"></div>
+
+  <!-- PIE -->
+  <div class="pie">
+    Gobierno del Estado de México. Secretaría de Educación, Ciencia,<br>
+    Tecnología e Innovación.<br>
+    Secretaría Técnica. Dirección de Tecnologías de la Información.
+  </div>
+
+</div>
+
+</body>
+</html>
